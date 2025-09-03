@@ -275,7 +275,6 @@ supervision.\\[2.5cm]
    pdfstartview={FitV},unicode,breaklinks=true]{hyperref}
 
 \usepackage[toc]{glossaries}
-\glossarystyle{long}
 \makeglossaries
 \DeclarePairedDelimiter\ceil{\lceil}{\rceil}
 \DeclarePairedDelimiter\floor{\lfloor}{\rfloor}
@@ -355,7 +354,7 @@ supervision.\\[2.5cm]
             \cosupname\\[1cm] % The co-supervisor's name
         \end{center}
 
-        \includegraphics{Figures/bits-logo.pdf} % University/department logo
+        % \includegraphics{Pictures/gitam_logo.png} % University/department logo (temporarily disabled)
        \\[1cm]
         \UNIVNAME, \CAMPUSNAME\\
         {\large \today}\\[4cm] % Date
